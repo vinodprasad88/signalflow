@@ -1,0 +1,116 @@
+[
+  {
+    "source": "GitHub",
+    "content": "Rate limiting errors are confusing and block our CI deploys."
+  },
+  {
+    "source": "GitHub",
+    "content": "The error messages for rate limits don’t explain what quota was exceeded."
+  },
+  {
+    "source": "GitHub",
+    "content": "Workers fail silently when hitting limits in production."
+  },
+
+  {
+    "source": "Support Ticket",
+    "content": "We cannot predict Workers pricing before launching to production."
+  },
+  {
+    "source": "Support Ticket",
+    "content": "Unexpected Workers costs after a traffic spike caused an internal escalation."
+  },
+  {
+    "source": "Support Ticket",
+    "content": "Billing dashboard does not clearly show which requests are billable."
+  },
+
+  {
+    "source": "Discord",
+    "content": "Docs examples are outdated compared to the current Workers API."
+  },
+  {
+    "source": "Discord",
+    "content": "The getting started guide skips important production considerations."
+  },
+  {
+    "source": "Discord",
+    "content": "It’s unclear when to use KV vs D1 vs Durable Objects."
+  },
+
+  {
+    "source": "Twitter",
+    "content": "Love Workers, but debugging production issues is painful."
+  },
+  {
+    "source": "Twitter",
+    "content": "Cloudflare Workers are powerful but observability feels lacking."
+  },
+  {
+    "source": "Twitter",
+    "content": "Wrangler dev restarts mid-request and makes local testing unreliable."
+  },
+
+  {
+    "source": "Email",
+    "content": "Enterprise customers want clearer SLAs around uptime and incident response."
+  },
+  {
+    "source": "Email",
+    "content": "Security team requested better audit logs for Workers deployments."
+  },
+
+  {
+    "source": "Community Forum",
+    "content": "It’s hard to know which Cloudflare product to choose for stateful workloads."
+  },
+  {
+    "source": "Community Forum",
+    "content": "Examples for Workers AI are too model-focused and not use-case driven."
+  },
+
+  {
+    "source": "Internal Sales Feedback",
+    "content": "Prospects often ask how Workers compare to AWS Lambda in real-world costs."
+  },
+  {
+    "source": "Internal Sales Feedback",
+    "content": "Customers struggle to explain Workers value to non-technical stakeholders."
+  },
+
+  {
+    "source": "GitHub",
+    "content": "Deploy failures don’t always include actionable error messages."
+  },
+  {
+    "source": "GitHub",
+    "content": "Wrangler error logs reference internal IDs without explanation."
+  },
+
+  {
+    "source": "Support Ticket",
+    "content": "We accidentally deployed breaking changes because preview environments are unclear."
+  },
+  {
+    "source": "Support Ticket",
+    "content": "Rollback instructions are scattered across multiple docs."
+  },
+
+  {
+    "source": "Discord",
+    "content": "Workers AI pricing isn’t obvious until after running experiments."
+  },
+  {
+    "source": "Discord",
+    "content": "It’s not clear which AI models are best for summarization vs classification."
+  },
+
+  {
+    "source": "Twitter",
+    "content": "Cloudflare tooling feels powerful but intimidating for smaller teams."
+  },
+  {
+    "source": "Twitter",
+    "content": "Love the speed of Workers, but the learning curve is steep."
+  }
+]
